@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Casas — Ceilândia Sustentável</title>
+    <meta name="description"
+        content="Dicas práticas para casas: economia doméstica sustentável, composteira, horta, reaproveitamento de água e redução de consumo em Ceilândia." />
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Estilos específicos para a página Casas */
+        .hero-figure img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 12px
+        }
+
+        .section-large {
+            padding: 20px 0
+        }
+
+        .lead {
+            color: var(--muted);
+            margin-top: 6px
+        }
+
+        .two-col {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            flex-wrap: wrap
+        }
+
+        .col-main {
+            flex: 1 1 640px
+        }
+
+        .col-side {
+            flex: 0 0 320px
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin: 14px 0
+        }
+
+        .photo-grid img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px
+        }
+
+        .tutorial {
+            background: #fbfffb;
+            border-left: 4px solid #b8e6d6;
+            padding: 14px;
+            border-radius: 8px;
+            margin-top: 12px
+        }
+
+        .step {
+            margin: 8px 0;
+            padding-left: 12px
+        }
+
+        .big-checklist {
+            white-space: pre-wrap;
+            background: #f7f9f8;
+            border: 1px solid #eef3f2;
+            padding: 14px;
+            border-radius: 8px;
+            font-family: inherit
+        }
+
+        .note {
+            background: #fffbe6;
+            border-left: 4px solid #ffd54a;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 12px
+        }
+
+        .cta-link {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 8px 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 10px
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 12px
+        }
+
+        @media (max-width:900px) {
+            .photo-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .col-side {
+                flex: 1 1 100%
+            }
+
+            .grid-2 {
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media (max-width:600px) {
+            .photo-grid {
+                grid-template-columns: 1fr
+            }
+        }
+
+        .small {
+            color: var(--muted)
+        }
+
+        .tip {
+            background: #f0fffa;
+            border-left: 4px solid #98e0cb;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 10px
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header" role="banner">
+        <div class="container">
+            <h1 class="brand">Ceilândia Sustentável</h1>
+            <p class="tagline">Casas — ações simples para reduzir despesas, desperdício e cuidar do planeta no dia a
+                dia.</p>
+            <nav class="main-nav" role="navigation" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="confeccoes.html">Confecções</a></li>
+                    <li><a href="restaurantes.html">Restaurantes</a></li>
+                    <li><a href="oficinas.html">Oficinas</a></li>
+                    <li><a href="casas.html" aria-current="page">Casas</a></li>
+                    <li><a href="recursos.html">Recursos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" role="main">
+        <!-- HERO -->
+        <section class="hero section-large">
+            <figure class="hero-figure">
+                <img src="images/casas-hero.jpg" alt="Família cuidando de horta em vasos em varanda" />
+                <figcaption class="small">Pequenas ações em casa reduzem despesas e ajudam a construir uma Ceilândia
+                    mais sustentável.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Introdução -->
+        <section class="section-large">
+            <h2>Economia sustentável em casa: por onde começar</h2>
+            <p class="lead">
+                Pequenas mudanças domésticas fazem diferença no bolso e no meio ambiente. Esta página traz orientações
+                práticas e passo a passo para moradores de Ceilândia
+                reduzirem consumo de água e energia, reaproveitarem alimentos e materiais, montar composteira e horta em
+                pequenos espaços, e organizar hábitos sustentáveis no dia a dia.
+            </p>
+
+            <div class="note">
+                <strong>Objetivo:</strong> oferecer medidas de baixo custo e fácil execução que qualquer família pode
+                experimentar — sem necessidade de grandes investimentos.
+            </div>
+        </section>
+
+        <!-- A. Reduzir consumo e desperdício em casa -->
+        <section id="reduzir" class="section-large">
+            <h2>A — Reduzir consumo e desperdício (economia no dia a dia)</h2>
+            <div class="two-col">
+                <div class="col-main">
+                    <h3>1. Água — hábitos que economizam</h3>
+                    <ul>
+                        <li>Feche a torneira ao ensaboar louça ou escovar os dentes.</li>
+                        <li>Use balde para lavar o carro e aproveite a água para regar plantas (quando não tiver
+                            detergente pesado).</li>
+                        <li>Instale redutores de vazão em chuveiros e torneiras; custo baixo e economia imediata.</li>
+                        <li>Reaproveite água de cozimento (por exemplo: água de cozimento de legumes) para regar plantas
+                            depois de resfriada.</li>
+                    </ul>
+
+                    <h3>2. Energia — corte gastos simples</h3>
+                    <ul>
+                        <li>Desligue aparelhos em stand-by (usando régua com interruptor onde possível).</li>
+                        <li>Troque lâmpadas incandescentes por LED; maior vida útil e menor consumo.</li>
+                        <li>Use geladeira com ventilação adequada e evite abrir a porta desnecessariamente.</li>
+                        <li>Para quem tem chuveiro elétrico: reduza tempo de banho e ajuste a regulagem quando o banho
+                            não exigir temperatura alta.</li>
+                    </ul>
+
+                    <h3>3. Alimentos — planejar para reduzir sobra</h3>
+                    <ul>
+                        <li>Planeje refeições da semana para comprar porções adequadas e evitar desperdício.</li>
+                        <li>Congele porções extras em recipientes pequenos para consumo posterior.</li>
+                        <li>Use sobras criativamente: sopa, refogado, omelete, risoto — ver receitas na seção de
+                            tutoriais.</li>
+                    </ul>
+                </div>
+
+                <aside class="col-side card">
+                    <h4>Checklist rápido — economia doméstica</h4>
+                    <div class="big-checklist">
+[ ] Conferir torneiras e reparar vazamentos
+[ ] Redutores em chuveiro/torneira instalados
+[ ] Lâmpadas LED substituídas onde possível
+[ ] Planejamento semanal de refeições
+[ ] Uso de régua para desligar aparelhos em stand-by
+                    </div>
+
+                    <h4 style="margin-top:12px">Dica rápida</h4>
+                    <p class="small">Pequenas mudanças como 10 minutos a menos de chuveiro por dia podem reduzir a conta
+                        significativamente ao final do mês.</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Divider / image -->
+        <section class="section-large">
+            <figure style="margin:0">
+                <img src="images/casas-mid1.jpg" alt="Baldes com água reutilizada para regar plantas"
+                    style="width:100%;height:340px;object-fit:cover;border-radius:12px" />
+                <figcaption class="small">Reaproveitar água e planejar refeições são ações simples com grande impacto.
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- B. Horta e composteira em casa -->
+        <section id="horta-composteira" class="section-large">
+            <h2>B — Horta e composteira — passo a passo para espaços pequenos</h2>
+            <p class="lead">Mesmo em apartamento ou casa com varanda é possível ter uma horta e composteira que reduzem
+                desperdício e complementam a alimentação.</p>
+
+            <div class="two-col">
+                <div class="col-main">
+                    <h3>Horta em vasos — o básico</h3>
+                    <p class="small">Plantas fáceis para começar: alface, cebolinha, salsinha, rúcula, ervas
+                        (manjericão, hortelã) e pimenta.</p>
+                    <ol>
+                        <li class="step"><strong>Escolha do vaso:</strong> use vasos com drenagem ou garrafas PET
+                            cortadas. Certifique-se de ter furos para escoamento.</li>
+                        <li class="step"><strong>Substrato:</strong> mistura de terra leve com composto orgânico ou
+                            húmus (2:1).</li>
+                        <li class="step"><strong>Semeadura/plantio:</strong> plante sementes ou mudas; manter a terra
+                            úmida (não encharcada).</li>
+                        <li class="step"><strong>Local:</strong> 4–6 horas de sol direto ajudem; em sombra parcial,
+                            prefira ervas e alface.</li>
+                        <li class="step"><strong>Colheita:</strong> faça cortes nas folhas externas primeiro para manter
+                            planta viva.</li>
+                    </ol>
+
+                    <h3>Composteira simples (Garrafão ou composteira de balde)</h3>
+                    <p class="small">Transforme cascas e restos vegetais em composto: reduz lixo orgânico e fornece
+                        adubo para a horta.</p>
+                    <ol>
+                        <li class="step"><strong>Escolha do recipiente:</strong> balde com tampa ou plástico perfurado;
+                            uma composteira tipo "minicomposteira" é ideal para apartamentos.</li>
+                        <li class="step"><strong>Camadas:</strong> intercale restos verdes (cascas, folhas) com material
+                            seco (papel picado, serragem sem tinta).</li>
+                        <li class="step"><strong>Aeração:</strong> revolver ocasionalmente com pá pequena para
+                            oxigenação.</li>
+                        <li class="step"><strong>Tempo:</strong> 2–3 meses para obter composto utilizável em pequena
+                            escala; manter úmido, mas não encharcado.</li>
+                    </ol>
+
+                    <div class="tip">
+                        <strong>Pequeno truque:</strong> pique ou triture cascas maiores antes de compostar — acelera a
+                        decomposição.
+                    </div>
+
+                    <h3>Reaproveitamento de água de chuva (coleta segura)</h3>
+                    <p class="small">Se tiver área de captação (calha), coletar água de chuva para regar plantas reduz
+                        consumo de água potável. Para uso doméstico direto, respeite normas de saúde local; para rega, é
+                        prático e seguro se filtrado simplesmente (malha e decantação).</p>
+                </div>
+
+                <aside class="col-side card">
+                    <h4>Kit de começo: o que você precisa</h4>
+                    <ul class="small">
+                        <li>Vasos ou recipientes (caixas, PET, baldes).</li>
+                        <li>Terra adubada ou composto; sementes/mudas.</li>
+                        <li>Ferramentas básicas: pá pequena, regador, tesoura.</li>
+                        <li>Baldes para composteira e material seco (papel picado).</li>
+                    </ul>
+
+                    <h4 style="margin-top:12px">Onde comprar barato</h4>
+                    <p class="small">Mercados locais, feiras e grupos de troca costumam ter mudas e terra a preços
+                        acessíveis. Também é possível pedir restos de poda em pontos de jardinagem para quem faz
+                        serviços locais.</p>
+                </aside>
+            </div>
+
+            <!-- fotos -->
+            <div class="photo-grid" style="margin-top:18px">
+                <img src="images/horta-vaso.jpg" alt="Vasos com alface e ervas na varanda" />
+                <img src="images/composteira.jpg" alt="Composteira caseira em balde" />
+                <img src="images/agua-coleta.jpg" alt="Recipiente coletando água de chuva" />
+            </div>
+
+            <h3 style="margin-top:12px">Guia rápido: montar uma composteira em balde (resumo)</h3>
+            <pre class="big-checklist">
+Material: 1 balde grande com tampa, furadeira (ou pregos quentes), palha/serragem, restos vegetais.
+Passo a passo:
+1) Fure o balde para ventilação.
+2) Coloque camada de material seco (2 cm).
+3) Adicione restos vegetais picados.
+4) Cubra com material seco.
+5) Revolva a cada 1–2 semanas. Manter úmido, não encharcado.
+      </pre>
+        </section>
+
+        <!-- Divider / image grande -->
+        <section class="section-large">
+            <figure style="margin:0">
+                <img src="images/casas-mid2.jpg" alt="Família cuidando da horta e composteira"
+                    style="width:100%;height:340px;object-fit:cover;border-radius:12px" />
+                <figcaption class="small">Horta e composteira caseira: menos lixo, mais alimento e economia.
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- Checklist final e chamadas -->
+        <section class="section-large">
+            <h2>Checklist final — ações simples para começar hoje</h2>
+            <pre class="big-checklist">
+[ ] Instalar redutor de vazão em torneiras/chuveiro
+[ ] Planejar refeições da semana
+[ ] Montar composteira em balde ou caixa
+[ ] Plantar 3 ervas em vasos (cebolinha, salsinha, manjericão)
+[ ] Trocar lâmpadas por LED onde possível
+[ ] Reaproveitar água de lavagem para rega (sempre filtrada)
+[ ] Separar resíduos secos e orgânicos (caixa para compostagem)
+[ ] Procurar grupos locais para trocar mudas e ferramentas
+      </pre>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <p>Projeto de extensão — Ceilândia Sustentável • <a
+                    href="mailto:contato@daniloprofissional.com.br">contato@daniloprofissional.com.br</a></p>
+            <p class="small">Observação: verifique normas locais de saúde e segurança antes de usar/revender alimentos;
+                em caso de dúvidas, consulte órgãos competentes (vigilância sanitária, SLU).</p>
+        </div>
+    </footer>
+</body>
+
+</html>

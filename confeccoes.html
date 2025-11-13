@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Confecções — Ceilândia Sustentável</title>
+    <meta name="description"
+        content="Guia completo para confecções e artesãos: separar retalhos, transformar em produtos e gerar renda — economia sustentável em Ceilândia." />
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Ajustes e componentes específicos da página */
+        .hero-figure img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 12px
+        }
+
+        .lead {
+            color: var(--muted);
+            margin-top: 6px
+        }
+
+        .section-large {
+            padding: 20px 0
+        }
+
+        .two-col {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            flex-wrap: wrap
+        }
+
+        .col-main {
+            flex: 1 1 640px
+        }
+
+        .col-side {
+            flex: 0 0 320px
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin: 14px 0
+        }
+
+        .photo-grid img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px
+        }
+
+        .tutorial {
+            background: #fbfffb;
+            border-left: 4px solid #b8e6d6;
+            padding: 14px;
+            border-radius: 8px;
+            margin-top: 12px
+        }
+
+        .step {
+            margin: 8px 0;
+            padding-left: 12px
+        }
+
+        .h3-strong {
+            font-weight: 700
+        }
+
+        .big-checklist {
+            white-space: pre-wrap;
+            background: #f7f9f8;
+            border: 1px solid #eef3f2;
+            padding: 14px;
+            border-radius: 8px;
+            font-family: inherit
+        }
+
+        .note {
+            background: #fffbe6;
+            border-left: 4px solid #ffd54a;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 12px
+        }
+
+        .cta-link {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 8px 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 10px
+        }
+
+        @media (max-width:900px) {
+            .photo-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .col-side {
+                flex: 1 1 100%
+            }
+        }
+
+        @media (max-width:600px) {
+            .photo-grid {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header" role="banner">
+        <div class="container">
+            <h1 class="brand">Ceilândia Sustentável</h1>
+            <p class="tagline">Confecções — transformar sobras em valor, com baixo custo e impacto positivo.</p>
+            <nav class="main-nav" role="navigation" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="confeccoes.html" aria-current="page">Confecções</a></li>
+                    <li><a href="restaurantes.html">Restaurantes</a></li>
+                    <li><a href="oficinas.html">Oficinas</a></li>
+                    <li><a href="casas.html">Casas</a></li>
+                    <li><a href="recursos.html">Recursos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" role="main">
+        <!-- HERO -->
+        <section class="hero section-large">
+            <figure class="hero-figure">
+                <img src="images/confeccoes-hero.jpg" alt="Máquina de costura com retalhos coloridos em bancada" />
+                <figcaption class="small">Guia completo para confecções e artesãos transformarem retalhos em produtos e
+                    renda.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Introdução longa -->
+        <section class="section-large">
+            <h2>Guia completo para confecções — economia sustentável na prática</h2>
+            <p class="lead">
+                Esta página foi pensada para dois públicos distintos: (A) confecções e ateliês que geram retalhos e
+                querem organizar esse material
+                para <strong>uso próprio</strong>, <strong>venda</strong> ou <strong>doação</strong>; e (B) coletivos,
+                costureiras e artesãos que recebem ou compram retalhos
+                e querem transformar esse insumo em produtos de qualidade e renda. A informação está separada e
+                detalhada para evitar confusão.
+            </p>
+
+            <p>
+                Vamos começar pelo exemplo prático de uma empresa que já faz a ponte entre fabricantes e comunidades:
+            </p>
+
+            <div class="card" style="margin-top:12px">
+                <h3 class="h3-strong">Exemplo inspirador — D'Queen Confecções</h3>
+                <p class="small">
+                    A <strong>D'Queen</strong> organiza doações de retalhos para pessoas e coletivos em todo o Distrito
+                    Federal. É um bom exemplo de empresa que transforma
+                    sobras em oportunidade. Caso você seja um coletor, costureira ou artesão interessado em receber
+                    retalhos, a D'Queen mantém um canal oficial:
+                    <a href="https://doacoes.dqueen.com.br" target="_blank"
+                        rel="noopener noreferrer">doacoes.dqueen.com.br</a>.
+                </p>
+                <p class="small"><strong>Importante:</strong> antes de aceitar ou redistribuir material, siga as boas
+                    práticas de triagem e higiene descritas abaixo.</p>
+            </div>
+        </section>
+
+        <!-- A. Para confecções — separar e organizar retalhos -->
+        <section id="para-confeccoes" class="section-large">
+            <h2>A — Para confecções: organizar retalhos (doação, venda ou uso próprio)</h2>
+            <p class="lead">Se você produz roupas ou trabalha em uma confecção, é possível reduzir desperdício e ainda
+                gerar receita ou apoiar a comunidade. Aqui está um passo a passo detalhado e as recomendações
+                operacionais.</p>
+
+            <div class="two-col">
+                <div class="col-main">
+                    <h3>1. Planejar e reduzir na fonte</h3>
+                    <p>
+                        Antes de pensar em doar ou encaminhar retalhos, analise o processo de corte e desenho. Técnicas
+                        simples reduzem sobras:
+                    </p>
+                    <ul>
+                        <li>Use layouts de corte que aproveitem melhor o tecido (anote variações de aproveitamento).
+                        </li>
+                        <li>Padronize tamanhos de peças quando possível para reduzir retalhos pequenos.</li>
+                        <li>Registre desperdício por lote — isso ajuda a negociar com fornecedores e melhorar custos.
+                        </li>
+                    </ul>
+
+                    <h3>2. Triagem e classificação</h3>
+                    <p>Organize um espaço dedicado para retalhos e adote este sistema mínimo:</p>
+                    <ul>
+                        <li><strong>Separar por fibra:</strong> algodão, poliéster, misto, linho, jeans, etc.</li>
+                        <li><strong>Separar por cor:</strong> claras, escuras, estampadas — facilita a criação de
+                            produtos sem necessidade de tingimento.</li>
+                        <li><strong>Separar por tamanho:</strong> pequenos (<10x10 cm), médios (10x30 cm), grandes (>
+                                30x30 cm).</li>
+                        <li><strong>Etiquetar caixas:</strong> data, lote, tipo de tecido e estado (bom/necessita
+                            lavagem).</li>
+                    </ul>
+
+                    <h3>3. Higiene, segurança e descarte</h3>
+                    <p>Antes de doar ou vender:</p>
+                    <ul>
+                        <li>Remova peças com óleo, fungos, manchas químicas ou odores fortes — descarte seguro ou
+                            encaminhe para reciclagem técnica.</li>
+                        <li>Se houver dúvida, lave em ciclo suave e seque ao sol. Anote se a doação requer higienização
+                            pelos receptores.</li>
+                        <li>Registre o que sai: quantidade, data e destinatário (importante para prestação de contas e
+                            transparência).</li>
+                    </ul>
+
+                    <h3>4. Embalagem e logística de entrega</h3>
+                    <p>
+                        Facilite a logística: prepare fardos ou caixas padronizadas; indique peso aproximado; combine
+                        data/hora de retirada ou ponto de entrega.
+                        Se for doação via plataformas (ex.: D'Queen), siga as orientações do canal.
+                    </p>
+
+                    <h3>5. Documentação e comunicação</h3>
+                    <p>
+                        Tenha um documento simples (planilha) com: data, quantidade aproximada (kg ou volume), destino,
+                        responsável pelo recebimento e observações.
+                        Isso evita acúmulo indevido e demonstra responsabilidade social da confecção.
+                    </p>
+
+                    <h3>6. Quando doar x quando vender</h3>
+                    <p>
+                        - <strong>Doar</strong>: quando há parceria com coletivos, ONG’s ou programas sociais; pode ser
+                        uma ação de responsabilidade social corporativa.
+                        - <strong>Vender</strong>: quando o material tem valor comercial; venda por quilo ou por caixas
+                        para artesãos.
+                        - Caso opte por vender, defina preço justo considerando qualidade e tipo de tecido (ex.: R$ X/kg
+                        para retalhos limpos).
+                    </p>
+                </div>
+            </div>
+
+            <!-- Fotos / exemplos -->
+            <div class="photo-grid" aria-hidden="false" style="margin-top:18px">
+                <img src="images/triagem1.jpg" alt="Pessoa organizando as caixas" />
+                <img src="images/triagem2.jpg" alt="Retalhos separados por cor" />
+                <img src="images/triagem3.jpg" alt="Funcionária embalando retalhos" />
+            </div>
+
+            <h3>7. Boas práticas para parcerias locais</h3>
+            <p>
+                - Prefira trabalhar com cooperativas ou grupos organizados (facilita logística).<br>
+                - Estabeleça periodicidade (ex.: doações mensais) para não sobrecarregar recebedores.<br>
+                - Combine critérios de qualidade e quantidade antes da retirada.
+            </p>
+        </section>
+
+        <!-- Divider / large image -->
+        <section class="section-large">
+            <figure style="margin:0">
+                <img src="images/confeccoes-mid.jpg" alt="Vários produtos feitos com retalhos expostos em banca"
+                    style="width:100%;height:360px;object-fit:cover;border-radius:12px" />
+                <figcaption class="small">Produtos feitos a partir de retalhos: sacolas, necessaires, almofadas e
+                    cobertores patchwork.</figcaption>
+            </figure>
+        </section>
+
+        <!-- B. Para quem recebe: tutoriais e ideias de produtos -->
+        <section id="para-receptores" class="section-large">
+            <h2>B — Para quem recebe ou compra retalhos: transformar em produtos e renda</h2>
+            <p class="lead">
+                Esta seção traz tutoriais detalhados, do mais simples ao mais elaborado, para transformar retalhos em
+                produtos úteis e vendáveis.
+                Começamos com itens de baixo custo e alta aceitação e depois demonstramos como fazer um <strong>cobertor
+                    de retalhos (patchwork)</strong>.
+            </p>
+
+            <h3>Ferramentas e materiais básicos (kit inicial)</h3>
+            <ul>
+                <li>Máquina de costura (básica), agulhas e linhas resistentes.</li>
+                <li>Tesoura de tecido, régua, alfinetes, giz de alfaiate.</li>
+                <li>Medições: fita métrica.</li>
+                <li>Material de acabamento: zíperes, botões, viés, entretela (se necessário).</li>
+                <li>Equipamento de higiene: sabão em pó neutro, balde, luvas (se for higienizar parte do material).</li>
+            </ul>
+
+            <hr />
+
+            <h3>Projeto 1 — Sacola patch simples (passo a passo)</h3>
+            <div class="tutorial">
+                <p><strong>Objetivo:</strong> aproveitar retalhos médios/grandes para fazer sacolas reutilizáveis para
+                    feira.</p>
+                <p><strong>Material:</strong> 2 painéis 35x40 cm (frente e verso), tiras para alça 60x6 cm, costura
+                    reta, linha resistente.</p>
+                <ol>
+                    <li class="step">Cortar dois painéis iguais (35x40 cm). Se usar patchwork, costure pedaços menores
+                        até atingir a medida.</li>
+                    <li class="step">Costurar as laterais e a base (direito com direito), deixando a abertura superior.
+                    </li>
+                    <li class="step">Virar para o lado direito, dobrar a borda superior 1 cm e depois 2 cm e costurar
+                        para acabamento.</li>
+                    <li class="step">Fixar as alças por dentro com costura reforçada (X ou retângulo duplo).</li>
+                    <li class="step">Passar vapor ou prensa leve para acabamento profissional.</li>
+                </ol>
+                <p class="small"><strong>Tempo:</strong> 20–35 minutos. <strong>Dificuldade:</strong> baixa.
+                    <strong>Preço sugerido:</strong> R$ 15–30 (varia por região e acabamento).
+                </p>
+            </div>
+
+            <h3>Projeto 2 — Necessaire com zíper (passo a passo)</h3>
+            <div class="tutorial">
+                <p><strong>Material:</strong> 25x18 cm (forro incluso), zíper 20 cm, entretela opcional.</p>
+                <ol>
+                    <li class="step">Cortar a base do corpo da necessaire com as medidas e preparar o forro.</li>
+                    <li class="step">Costurar o zíper entre o tecido externo e o forro (técnica de “zíper aplicado”).
+                    </li>
+                    <li class="step">Costurar as laterais e acabar as pontas do zíper.</li>
+                    <li class="step">Virar e finalizar com pressing.</li>
+                </ol>
+                <p class="small">Tempo: 30–45 min. Preço sugerido: R$ 18–35.</p>
+            </div>
+
+            <h3>Projeto 3 — Porta-cartões / carteira simples</h3>
+            <div class="tutorial">
+                <p><strong>Material:</strong> retalho 20x10 cm, dobra ao meio, costura lateral, acabamento com viés ou
+                    ponto escondido.</p>
+                <p class="small">Tempo: 10–15 min. Preço sugerido: R$ 8–15.</p>
+            </div>
+
+            <hr />
+
+            <!-- Cobertor de retalhos / Patchwork blanket (detalhado) -->
+            <section aria-labelledby="cobertor">
+                <h3 id="cobertor">Cobertor de retalhos (Patchwork) — tutorial detalhado</h3>
+                <p class="lead">O cobertor de retalhos é um produto de destaque: alto valor agregado, aproveitamento
+                    extensivo de material e apelo sustentável. Abaixo está um tutorial passo a passo bem detalhado.</p>
+
+                <h4>Planejamento e design</h4>
+                <p>
+                    - Defina o tamanho final (ex.: infantil 90x120 cm; solteiro 140x200 cm; casal 200x220 cm).
+                    - Decida o padrão: quadrados iguais (patchwork clássico), tiras, bloco improvisado.
+                    - Calcule quantos quadrados serão necessários (ex.: para 140x200 cm com quadrados 20x20 cm => 7x10 =
+                    70 quadrados).
+                </p>
+
+                <h4>Materiais necessários</h4>
+                <ul>
+                    <li>Retalhos em bom estado suficientes para os quadrados (20x20 cm padrão) — prefira tecidos
+                        lavados.</li>
+                    <li>Forro (manta acrílica ou algodão) do tamanho do cobertor.</li>
+                    <li>Tecido de backing (parte de baixo) para cobrir o verso.</li>
+                    <li>Linha resistente e agulhas para máquina.</li>
+                    <li>Alfinetes, régua, cortador rotativo (opcional), base de corte.</li>
+                </ul>
+
+                <h4>Passo a passo</h4>
+                <ol>
+                    <li class="step"><strong>Corte dos quadrados:</strong> corte quadrados de 21x21 cm (inclui margem de
+                        costura). Se quiser precisão, use cortador rotativo.</li>
+                    <li class="step"><strong>Costura dos blocos:</strong> una 4 quadrados para formar blocos maiores
+                        (opcional). Costure com margem de 0,7–1 cm; pressione as costuras abertas.</li>
+                    <li class="step"><strong>Montagem:</strong> organize os quadrados no chão ou mesa em ordem final,
+                        alternando cores e texturas para equilíbrio visual.</li>
+                    <li class="step"><strong>Costura final do topo:</strong> costure fileiras horizontais e depois una
+                        as fileiras entre si. Pressione bem cada fileira.</li>
+                    <li class="step"><strong>Sanduíche:</strong> coloque o topo costurado (lado bom para cima), a manta
+                        e o backing com o lado bom para baixo — alinhe e prenda com alfinetes longos.</li>
+                    <li class="step"><strong>Quilting:</strong> costure em linhas retas a cada 5–10 cm para fixar as
+                        três camadas (topo, manta, backing). Pode-se fazer quilting à mão ou máquina.</li>
+                    <li class="step"><strong>Bainha final:</strong> dobre a borda do backing sobre a frente e costure
+                        uma bainha de acabamento (ou use viés pronto).</li>
+                </ol>
+
+                <p class="small"><strong>Tempo estimado:</strong> 8–20 horas (dependendo da experiência e do tamanho).
+                    <strong>Dificuldade:</strong> média a alta. <strong>Preço sugerido:</strong> varia muito — considere
+                    custo hora × material + margem; cobertores patchwork costumam ter bom valor de venda em feiras e
+                    lojas de artesanato.
+                </p>
+
+                <div class="note">
+                    <strong>Dica prática:</strong> para vender mais rápido, ofereça opções personalizadas (cores sob
+                    encomenda), produzir tamanhos menores como mantas de berço ou puffs.
+                </div>
+
+                <!-- foto grande ilustrativa -->
+                <figure style="margin-top:12px">
+                    <img src="images/cobertor.jpg" alt="Cobertor patchwork colorido pronto"
+                        style="width:100%;height:360px;object-fit:cover;border-radius:10px" />
+                    <figcaption class="small">Cobertor de retalhos: produto de alto valor agregado que aproveita grande
+                        volume de material.</figcaption>
+                </figure>
+            </section>
+
+            <!-- Outros produtos e variações -->
+            <section style="margin-top:16px">
+                <h4>Outras ideias de produtos</h4>
+                <ul>
+                    <li>Almofadas e capas de almofada (simples e rápidas).</li>
+                    <li>Tapetes pequenos (trançados ou costurados).</li>
+                    <li>Chaveiros, laços, scrunchies (ótimos para aproveitar retalhos pequenos).</li>
+                    <li>Brinquedos simples para crianças (com segurança e limpeza).</li>
+                </ul>
+            </section>
+
+            <!-- Checklist para produção em pequena escala -->
+            <section style="margin-top:12px">
+                <h4>Checklist para iniciar produção e venda</h4>
+                <pre class="big-checklist">
+[ ] Definir 2–3 produtos iniciais
+[ ] Fazer protótipos (2–3 unidades cada)
+[ ] Calcular tempo de produção (minutos por peça)
+[ ] Calcular custo (materiais + mão de obra)
+[ ] Definir preço de venda e canal (WhatsApp, feiras, redes)
+[ ] Fotografar produtos (boa iluminação)
+[ ] Criar legenda/descritivo com materiais e cuidados
+[ ] Testar venda com 5 clientes e coletar feedback
+        </pre>
+            </section>
+        </section>
+
+        <!-- Monetização, divulgação e venda -->
+        <section class="section-large">
+            <h2>Como vender, divulgar e precificar</h2>
+            <h3>Precificação simples</h3>
+            <p class="small">
+                1) <strong>Calcule tempo:</strong> defina um valor por hora (ex.: R$ 20/h) e multiplique pelo tempo da
+                peça.
+                2) <strong>Custos de materiais:</strong> some tecido, linha, zíper, entretela, alfinetes etc.
+                3) <strong>Margem de lucro:</strong> adicione 30–50% dependendo da complexidade e demanda local.
+                4) <strong>Preço final:</strong> combine custo + tempo + margem; verifique preços de produtos similares
+                no mercado.
+            </p>
+
+            <h3>Divulgação</h3>
+            <ul>
+                <li>Fotografe seus produtos com boa iluminação e fundo neutro.</li>
+                <li>Use WhatsApp, Instagram e Facebook para divulgar localmente.</li>
+                <li>Participe de feiras, bazares e eventos comunitários em Ceilândia.</li>
+                <li>Considere criar pequenas coleções temáticas ou kits de produtos para aumentar o valor percebido.
+                </li>
+            </ul>
+
+            <h3>Parcerias e redes de apoio</h3>
+            <p>
+                Conecte-se com cooperativas, ONGs e canais de doação (como <a href="https://doacoes.dqueen.com.br"
+                    target="_blank" rel="noopener noreferrer">D'Queen</a>)
+                para receber retalhos, ampliar a produção e aumentar a responsabilidade social. Troque experiências com
+                outros artesãos e confecções.
+            </p>
+
+            <h3>Dicas finais</h3>
+            <ul>
+                <li>Mantenha registros simples de produção e vendas para controle financeiro.</li>
+                <li>Recicle retalhos pequenos em enchimentos, brinquedos ou mini acessórios.</li>
+                <li>Experimente sempre novos produtos com protótipos antes de investir pesado.</li>
+                <li>Valorize a narrativa sustentável dos produtos ao divulgar: “feito com retalhos reaproveitados,
+                    ajudando a reduzir desperdício”.</li>
+            </ul>
+
+            <!-- Imagem ilustrativa final -->
+            <figure style="margin-top:18px">
+                <img src="images/colchas-retalho.jpg" alt="Produtos finalizados à venda em feira local"
+                    style="width:100%;height:360px;object-fit:cover;border-radius:12px" />
+                <figcaption class="small">Exposição de colchas de retalho.
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <p>
+                Projeto de extensão — Ceilândia Sustentável •
+                <a href="mailto:contato@daniloprofissional.com.br">contato@daniloprofissional.com.br</a>
+            </p>
+            <p class="small">© 2025 Ceilândia Sustentável — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

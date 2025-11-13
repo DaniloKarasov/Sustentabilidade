@@ -208,3 +208,65 @@ button, .cta{cursor:pointer}
   .container{padding:0}
   .card{box-shadow:none;border:1px solid #ccc}
 }
+
+/* Card de apresentação do desenvolvedor */
+.profile-card{
+  display:flex;
+  gap:20px;
+  align-items:center;
+  background: #ffffff;
+  border-radius:12px;
+  padding:18px;
+  box-shadow: 0 8px 24px rgba(15,23,32,0.06);
+  border: 1px solid rgba(15,23,32,0.04);
+  max-width:860px;
+  margin:18px auto;
+  flex-wrap:wrap;
+}
+
+.profile-photo{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  flex:0 0 120px;
+  border:3px solid #0f7a5a; /* tom verde (ajuste se usar variável) */
+}
+
+.profile-info{
+  flex:1 1 320px;
+  min-width:200px;
+}
+
+.profile-text{
+  margin:0 0 12px 0;
+  color:#2f2f2f;
+  line-height:1.45;
+  font-size:0.98rem;
+}
+
+/* Botão simples */
+.profile-link{
+  display:inline-block;
+  background:#0f7a5a;
+  color:#fff;
+  text-decoration:none;
+  padding:8px 14px;
+  border-radius:10px;
+  font-weight:600;
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+
+.profile-link:hover,
+.profile-link:focus{
+  transform:translateY(-2px);
+  box-shadow: 0 8px 18px rgba(15,122,90,0.18);
+  outline:none;
+}
+
+/* Responsividade */
+@media (max-width:700px){
+  .profile-card{padding:14px;gap:12px}
+  .profile-photo{width:96px;height:96px;flex:0 0 96px}
+  .profile-text{font-size:0.95rem}
+}
